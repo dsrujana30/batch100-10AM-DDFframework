@@ -1,0 +1,22 @@
+URL = http://127.0.0.1/orangehrm-2.5.0.2/login.php
+UN = selenium
+PWD = selenium1
+
+XUN = //input[@type='text']
+XPWD = //input[@type='password']
+XSUB = //input[@type='Submit']
+
+XPIM = //li[@id= 'pim']
+XADDEmp = //span[text()='Add Employee']
+
+Xiframe = //iframe[@id = 'rightMenu']
+XID = //input[@id='txtEmployeeId']
+XLAST  = //input[@id='txtEmpLastName']
+XMID = //input[@id='txtEmpMiddleName']
+XFIRST = //input[@id='txtEmpFirstName']
+XNICK = //input[@id='txtEmpNickName']
+XPOHOT =  //input[@id='photofile']
+XSAVE =  //input[@id = 'btnEdit']
+XBACK = //input[@value = 'Back']
+
+emplink = //form[@id = 'standardView']
